@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2085665667">
+<path id="Rectangle 29" d="M0 30C0 13.4315 13.4315 0 30 0C46.5685 0 60 13.4315 60 30C60 46.5685 46.5685 60 30 60C13.4315 60 0 46.5685 0 30Z" fill="#02172B"/>
+<g id="logout-new">
+<path d="M29.5 21H25.5C23.0147 21 21 23.0147 21 25.5V34.5C21 36.9853 23.0147 39 25.5 39H29.5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+<path d="M28 22.8C28 20.85 29.7 19.35 31.6 19.72L36.7 20.72C38.62 21.1 40 22.78 40 24.74V35.26C40 37.22 38.62 38.9 36.7 39.28L31.6 40.28C29.7 40.65 28 39.15 28 37.2V22.8Z" fill="white"/>
+<path d="M27.5 30H18.5M18.5 30L21.5 27M18.5 30L21.5 33" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>
