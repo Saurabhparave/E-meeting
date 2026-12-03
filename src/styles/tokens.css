@@ -1,0 +1,120 @@
+/* ==========================================================================
+   eMeetings Design System Tokens
+   Extracted directly from Figma file: Meeting-Dashboard (Page 0:1 Final)
+   ========================================================================== */
+
+:root {
+  /* Brand & Surface Colors */
+  --color-shell-bg: #1e2732;
+  --color-brand-navy: #02172b;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f0f0f0;
+  --color-surface-subtle: #e5e5e5;
+  --color-surface-highlight: rgba(217, 217, 217, 0.19);
+  --color-nav-pill-bg: rgba(255, 255, 255, 0.08);
+  --color-nav-icon-bg: rgba(255, 255, 255, 0.1);
+
+  /* Text Colors */
+  --color-ink-primary: #02172b;
+  --color-ink-secondary: #262a41;
+  --color-ink-body: #263238;
+  --color-ink-muted: #464646;
+  --color-ink-subtle: #9095a4;
+  --color-ink-inverse: #ffffff;
+  --color-ink-inverse-muted: rgba(255, 255, 255, 0.7);
+  --color-ink-inverse-soft: rgba(255, 255, 255, 0.8);
+
+  /* Accent & Semantic Colors */
+  --color-accent-blue: #0f63d8;
+  --color-accent-orange-start: #ff9a44;
+  --color-accent-orange-end: #fc6027;
+  --color-semantic-approve: #185204;
+  --color-semantic-reject: #bd0e2b;
+  --color-semantic-ongoing: #e61e3f;
+  --color-sticky-note: #ffff80;
+
+  /* Meeting Status Card Gradients */
+  --gradient-card-past: linear-gradient(116.24deg, #6683a3 2.75%, #26313d 101.01%);
+  --gradient-card-ongoing: linear-gradient(116.24deg, #1d82ff 2.75%, #0a58ca 101.01%);
+  --gradient-card-upcoming: linear-gradient(116.24deg, #ff9a44 2.75%, #fc6027 101.01%);
+
+  /* Borders */
+  --border-card: 1px solid #bebebe;
+  --border-input: 1px solid #bebebe;
+  --border-divider: 1px solid rgba(2, 23, 43, 0.12);
+  --border-divider-inverse: 1px solid rgba(255, 255, 255, 0.15);
+  --border-tile: 0.5px solid #bebebe;
+
+  /* Typography */
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-brand: 'Playfair Display', Georgia, serif;
+
+  /* Font Sizes (Web-calibrated scale) */
+  --text-page-title: 26px;
+  --text-section-title: 18px;
+  --text-subtitle: 15px;
+  --text-body-lg: 15px;
+  --text-body: 14px;
+  --text-meta: 12px;
+  --text-brand: 17px;
+
+  /* Font Weights */
+  --fw-extralight: 200;
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+
+  /* Border Radii */
+  --radius-sheet: 30px;
+  --radius-card: 30px;
+  --radius-panel: 20px;
+  --radius-input: 15px;
+  --radius-note: 15px;
+  --radius-pill: 60px;
+  --radius-btn: 30px;
+  --radius-drawer: 50px;
+  --radius-circle: 9999px;
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --page-gutter-desktop: 70px;
+  --page-gutter-tablet: 32px;
+  --page-gutter-mobile: 16px;
+
+  /* Layout & Component Dimensions */
+  --max-app-width: 1920px;
+  --header-height-desktop: 149px;
+  --drawer-width-desktop: 628px;
+  --btn-height-lg: 60px;
+  --btn-height-md: 50px;
+  --input-height: 67px;
+
+  /* Elevation & Shadows */
+  --shadow-modal: 0 24px 64px rgba(2, 23, 43, 0.28);
+  --shadow-dropdown: 0 16px 40px rgba(2, 23, 43, 0.22);
+  --shadow-note: 0 10px 24px rgba(2, 23, 43, 0.12);
+  --shadow-card-hover: 0 12px 28px rgba(2, 23, 43, 0.14);
+
+  /* Transitions */
+  --transition-fast: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-base: 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Z-index layers */
+  --z-header: 30;
+  --z-dropdown: 40;
+  --z-drawer-backdrop: 50;
+  --z-drawer: 60;
+  --z-modal-backdrop: 70;
+  --z-modal: 80;
+}

@@ -1,0 +1,376 @@
+/* ==========================================================================
+   eMeetings Responsive Breakpoints
+   Target viewports: 1920px, 1440px, 1280px, 1024px, 768px, 430px, 390px
+   ========================================================================== */
+
+/* Laptop & Compact Desktop (<= 1520px) */
+@media (max-width: 1520px) {
+  .app-header {
+    padding: 10px var(--page-gutter-tablet);
+    gap: 12px;
+  }
+
+  .app-sheet {
+    padding: clamp(14px, 2vh, 24px) var(--page-gutter-tablet) clamp(14px, 2vh, 24px);
+  }
+
+  .app-header__left {
+    gap: 12px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: minmax(240px, 0.45fr) minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .dashboard-lower-box {
+    padding: clamp(12px, 1.6vh, 18px) clamp(14px, 1.5vw, 20px);
+    gap: 18px;
+  }
+}
+
+/* Tablet Landscape / Small Laptop (<= 1180px) */
+@media (max-width: 1180px) {
+  .app-shell {
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+  }
+
+  .app-sheet {
+    overflow: visible;
+  }
+
+  .top-nav-pill {
+    display: none;
+  }
+
+  .timestamp-pill {
+    display: none;
+  }
+
+  .login-card {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: minmax(0, 1fr);
+    height: auto;
+  }
+
+  .dashboard-hero-card {
+    min-height: 260px;
+    max-height: 320px;
+  }
+
+  .dashboard-main-col {
+    height: auto;
+  }
+
+  .dashboard-lower-box {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .archive-split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    padding-top: 48px;
+  }
+
+  .archive-split > div:first-child,
+  .archive-split > div:last-child {
+    overflow: visible;
+  }
+
+  .archive-split__divider {
+    width: 100%;
+    height: 1px;
+    min-height: 0;
+  }
+
+  .agenda-list,
+  .doc-reader-card__scroll {
+    overflow: visible;
+    max-height: none;
+  }
+
+  .doc-reader-card {
+    min-height: 420px;
+  }
+
+  .doc-footer-bar {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .doc-footer-bar__center,
+  .doc-footer-bar__actions {
+    grid-column: 1;
+    justify-self: center;
+  }
+
+  .filter-popover {
+    left: 0;
+    right: auto;
+  }
+}
+
+/* Tablet Portrait (<= 900px) */
+@media (max-width: 900px) {
+  .login-card {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 24px;
+  }
+
+  .login-visual {
+    aspect-ratio: 1100 / 1430;
+    width: 100%;
+    max-width: 360px;
+    max-height: none;
+    margin: 0 auto;
+  }
+
+  .meeting-cards-grid {
+    --cards-gap: 14px;
+  }
+
+  .meeting-cards-grid .meeting-card {
+    flex: 0 0 min(290px, 84%);
+    min-height: 156px;
+  }
+
+  .agenda-card {
+    padding: 18px 20px;
+  }
+
+  .agenda-card__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .agenda-card__actions {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .doc-reader-card {
+    padding: 20px 22px;
+  }
+
+  .sticky-notes-layer {
+    float: none;
+    width: 100%;
+    margin: 0 0 18px 0;
+  }
+}
+
+/* Mobile (<= 540px — covers 430px and 390px cleanly) */
+@media (max-width: 540px) {
+  .app-header {
+    min-height: 82px;
+    padding: 14px var(--page-gutter-mobile);
+    gap: 10px;
+  }
+
+  .app-header__left {
+    gap: 10px;
+  }
+
+  .app-header__divider {
+    height: 40px;
+  }
+
+  .header-menu-btn {
+    width: 46px;
+    height: 46px;
+  }
+
+  .brand-pill {
+    height: 48px;
+    padding: 6px 14px 6px 10px;
+    gap: 6px;
+  }
+
+  .brand-pill__logo {
+    width: 26px;
+    height: 30px;
+  }
+
+  .brand-pill__text {
+    font-size: 16px;
+  }
+
+  .header-icon-btn {
+    width: 44px;
+    height: 44px;
+  }
+
+  .header-icon-btn__dot {
+    top: 10px;
+    right: 10px;
+  }
+
+  .app-sheet {
+    border-radius: 22px 22px 0 0;
+    padding: 22px var(--page-gutter-mobile) 32px;
+  }
+
+  .login-shell {
+    padding: 14px;
+  }
+
+  .login-card {
+    border-radius: 22px;
+    padding: 18px;
+    gap: 24px;
+  }
+
+  .login-heading {
+    margin-top: 24px;
+  }
+
+  .login-subtitle {
+    margin-bottom: 24px;
+  }
+
+  .input-field {
+    height: 48px;
+  }
+
+  .input-field__control {
+    padding: 0 48px 0 16px;
+    font-size: 14px;
+  }
+
+  .btn {
+    height: 44px;
+    padding: 0 16px;
+    font-size: 14px;
+  }
+
+  .meeting-dropdown,
+  .search-pill {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .page-top-row__controls {
+    width: 100%;
+  }
+
+  .dashboard-lower-box {
+    padding: 16px;
+    border-radius: 22px;
+  }
+
+  .calendar-widget__month {
+    font-size: 17px;
+  }
+
+  .circle-nav-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .calendar-days-grid {
+    gap: 2px;
+  }
+
+  .calendar-day-btn {
+    gap: 8px;
+    padding: 4px 0;
+  }
+
+  .calendar-day-btn__dow {
+    font-size: 11px;
+    letter-spacing: 0.1px;
+  }
+
+  .calendar-day-btn__num {
+    width: 34px;
+    height: 34px;
+    font-size: 14px;
+  }
+
+  .subpanel-card {
+    padding: 16px;
+  }
+
+  .subpanel-card__title-wrap {
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .subpanel-card__title {
+    font-size: 16px;
+  }
+
+  .shared-doc-row__label,
+  .quick-access-row__title {
+    font-size: 14px;
+  }
+
+  .quick-access-row {
+    gap: 8px;
+  }
+
+  .quick-access-row__date {
+    font-size: 12px;
+  }
+
+  .menu-drawer {
+    width: 92vw;
+    padding: 28px 24px;
+    border-radius: 0 30px 30px 0;
+  }
+
+  .menu-drawer__avatar {
+    width: 78px;
+    height: 78px;
+    margin-bottom: 16px;
+  }
+
+  .menu-drawer__link {
+    font-size: 16px;
+    gap: 14px;
+    padding: 10px 12px;
+  }
+
+  .committee-row {
+    padding: 14px 12px;
+  }
+
+  .archive-date-tile {
+    width: 56px;
+    height: 56px;
+    font-size: 14px;
+  }
+
+  .doc-tool-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .doc-reader-card {
+    padding: 16px;
+  }
+
+  .doc-reader-card__body {
+    font-size: 15px;
+    line-height: 27px;
+  }
+
+  .pagination-bar {
+    gap: 12px;
+  }
+
+  .pagination-bar__btn {
+    width: 44px;
+    height: 44px;
+  }
+}
